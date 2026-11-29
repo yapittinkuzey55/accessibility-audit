@@ -5,17 +5,13 @@ An AI-powered tool for auditing web accessibility compliance, generating actiona
 ## Features
 - **CLI**: Console, HTML, PDF, CSV reports
 - **Web Interface**: Real-time audit via browser (Flask app)
+- **REST API**: Programmatic access to reports (POST /api/audit)
 - **Mock AI**: Simulates WCAG 2.1 checks with issue classification
 - **Comprehensive**: 5+ report formats (console, HTML, PDF, CSV, web)
 - **Docker**: Containerized deployment
 - **Security**: Automated security scanning
 - **Visual Reports**: Interactive pie charts with severity distribution
 - **Remediation**: Actionable fixes for each issue
-
-## Installation
-```bash
-pip install ai-accessibility-audit
-```
 
 ## Usage
 ```bash
@@ -25,6 +21,9 @@ ai-audit --url https://example.com
 # Web Interface
 python app.py
 # Visit http://localhost:5000
+
+# REST API
+curl -X POST http://localhost:5000/api/audit -H "Content-Type: application/json" -d '{"url": "https://example.com"}'
 
 # Docker
 
@@ -39,3 +38,4 @@ docker run -p 5000:5000 ai-accessibility-audit
 - **PDF**: Printable report with remediation instructions
 - **CSV**: Machine-readable format for data analysis
 - **Web**: Real-time audit with remediation guidance
+- **API**: JSON response for programmatic integration
