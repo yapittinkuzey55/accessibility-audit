@@ -3,10 +3,10 @@
 An AI-powered tool for auditing web accessibility compliance, generating actionable reports (WCAG 2.1).
 
 ## Features
-- Analyzes HTML for accessibility issues (WCAG 2.1)
-- Generates console, HTML, and PDF reports
-- Mock AI model simulating real-world checks
-- Detailed issue classification (e.g., WCAG 1.1.1)
+- **CLI**: Console, HTML, PDF reports
+- **Web Interface**: Real-time audit via browser (Flask app)
+- **Mock AI**: Simulates WCAG 2.1 checks with issue classification
+- **Comprehensive**: 4+ report formats (console, HTML, PDF, web)
 
 ## Installation
 ```bash
@@ -15,10 +15,16 @@ pip install ai-accessibility-audit
 
 ## Usage
 ```bash
+# CLI
 ai-audit --url https://example.com
+
+# Web Interface
+python app.py
+# Visit http://localhost:5000
 ```
 
 ## Report Output
 - Console: Detailed issue list
-- File: `accessibility_report.html` (HTML format)
-- File: `accessibility_report.pdf` (PDF format)
+- File: `accessibility_report.html` (HTML)
+- File: `accessibility_report.pdf` (PDF)
+- Web: Interactive report at `http://localhost:5000`

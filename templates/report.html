@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accessibility Report</title>
+</head>
+<body>
+    <h1>Accessibility Report for {{ url }}</h1>
+    <h2>Issues Found:</h2>
+    <ul>
+        {% for issue in issues %}
+            <li>{{ issue.issue }} ({{ issue.severity }})</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
