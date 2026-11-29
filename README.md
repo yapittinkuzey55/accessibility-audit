@@ -4,7 +4,7 @@ An AI-powered tool for auditing web accessibility compliance, generating actiona
 
 ## Features
 - Analyzes HTML for accessibility issues (WCAG 2.1)
-- Generates console and HTML reports
+- Generates console, HTML, and PDF reports
 - Mock AI model simulating real-world checks
 - Detailed issue classification (e.g., WCAG 1.1.1)
 
@@ -21,3 +21,4 @@ ai-audit --url https://example.com
 ## Report Output
 - Console: Detailed issue list
 - File: `accessibility_report.html` (HTML format)
+- File: `accessibility_report.pdf` (PDF format)
