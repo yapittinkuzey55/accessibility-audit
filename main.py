@@ -1,7 +1,7 @@
 import requests
 from bs4 import BeautifulSoup
 
-def analyze_website(url):
+def analyze_accessibility(url):
     try:
         response = requests.get(url)
         response.raise_for_status()
