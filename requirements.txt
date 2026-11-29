@@ -1,5 +1,5 @@
-beautifulsoup4
-requests
 flask
-reportlab
+requests
 lxml
+playwright
+reportlab
