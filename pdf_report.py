@@ -1,7 +1,3 @@
-import os
-from reportlab.lib.pagesizes import letter
-from reportlab.pdfgen import canvas
-
 def generate_pdf_report(issues, url):
     filename = 'accessibility_report.pdf'
     c = canvas.Canvas(filename, pagesize=letter)
@@ -9,7 +5,8 @@ def generate_pdf_report(issues, url):
     c.drawString(100, 730, "Issues Found:")
     y = 710
     for issue in issues:
-        c.drawString(120, y, f"- {issue['issue']} ({issue['severity']})")
-        y -= 20
+        c.drawString(100, y, f"- {issue['issue']} ({issue['severity']})")
+        c.drawString(100, y-15, f"  Remediation: {issue['remediation']}")
+        y -= 35
     c.save()
     return filename

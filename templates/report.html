@@ -9,7 +9,9 @@
     <h2>Issues Found:</h2>
     <ul>
         {% for issue in issues %}
-            <li>{{ issue.issue }} ({{ issue.severity }})</li>
+            <li>{{ issue.issue }} ({{ issue.severity }})<br>
+                <small>Remediation: {{ issue.remediation }}</small>
+            </li>
         {% endfor %}
     </ul>
     <h2>Issue Severity Distribution</h2>

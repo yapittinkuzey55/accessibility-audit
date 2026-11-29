@@ -10,6 +10,7 @@ An AI-powered tool for auditing web accessibility compliance, generating actiona
 - **Docker**: Containerized deployment for easy scaling
 - **Security**: Automated security scanning (safety)
 - **Visual Reports**: Interactive pie charts showing issue severity
+- **Remediation**: Actionable fixes for each accessibility issue
 
 ## Installation
 ```bash
@@ -33,7 +34,7 @@ docker run -p 5000:5000 ai-accessibility-audit
 ```
 
 ## Report Output
-- Console: Detailed issue list
-- File: `accessibility_report.html` (HTML with visual chart)
-- File: `accessibility_report.pdf` (PDF)
-- Web: Interactive report with severity visualization
+- **Console**: Detailed issue list with remediation
+- **HTML**: Interactive report with visual charts and remediation steps
+- **PDF**: Printable report with remediation instructions
+- **Web**: Real-time audit with remediation guidance
