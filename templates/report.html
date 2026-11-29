@@ -9,37 +9,14 @@
     <h2>Issues Found:</h2>
     <ul>
         {% for issue in issues %}
-            <li>{{ issue.issue }} ({{ issue.severity }})<br>
+            <li>
+                <a href="{{ issue.wcag_url }}" target="_blank">{{ issue.issue }}</a>
+                ({{ issue.severity }})
+                <br>
                 <small>Remediation: {{ issue.remediation }}</small>
             </li>
         {% endfor %}
     </ul>
-    <h2>Issue Severity Distribution</h2>
-    <canvas id="issueChart" width="400" height="200"></canvas>
-    <h2>WCAG Compliance Groups</h2>
-    <div class="wcag-groups">
-        {% for wcag_code, issues in wcag_groups.items() %}
-            <h3>WCAG {{ wcag_code }} ({{ issues|length }} issues)</h3>
-            <ul>
-                {% for issue in issues %}
-                    <li>{{ issue.issue }}</li>
-                {% endfor %}
-            </ul>
-        {% endfor %}
-    </div>
-    <script>
-        const ctx = document.getElementById('issueChart').getContext('2d');
-        new Chart(ctx, {
-            type: 'pie',
-            data: {
-                labels: ['High', 'Medium'],
-                datasets: [{
-                    label: 'Issue Severity',
-                    data: [{{ high_count }}, {{ medium_count }}],
-                    backgroundColor: ['#FF6384', '#36A2EB']
-                }]
-            }
-        });
-    </script>
+    <!-- ... rest of the template ... -->
 </body>
 </html>
