@@ -16,6 +16,17 @@
     </ul>
     <h2>Issue Severity Distribution</h2>
     <canvas id="issueChart" width="400" height="200"></canvas>
+    <h2>WCAG Compliance Groups</h2>
+    <div class="wcag-groups">
+        {% for wcag_code, issues in wcag_groups.items() %}
+            <h3>WCAG {{ wcag_code }} ({{ issues|length }} issues)</h3>
+            <ul>
+                {% for issue in issues %}
+                    <li>{{ issue.issue }}</li>
+                {% endfor %}
+            </ul>
+        {% endfor %}
+    </div>
     <script>
         const ctx = document.getElementById('issueChart').getContext('2d');
         new Chart(ctx, {

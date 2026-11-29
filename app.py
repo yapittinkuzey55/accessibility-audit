@@ -13,7 +13,12 @@ def audit():
     result = analyze_accessibility(url)
     high_count = sum(1 for issue in result['issues'] if issue['severity'] == 'high')
     medium_count = sum(1 for issue in result['issues'] if issue['severity'] == 'medium')
-    return render_template('report.html', url=url, issues=result['issues'], high_count=high_count, medium_count=medium_count)
+    return render_template('report.html', 
+                         url=url, 
+                         issues=result['issues'],
+                         high_count=high_count,
+                         medium_count=medium_count,
+                         wcag_groups=result['wcag_groups'])
 
 @app.route('/api/audit', methods=['POST'])
 def api_audit():

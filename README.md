@@ -12,6 +12,7 @@ An AI-powered tool for auditing web accessibility compliance, generating actiona
 - **Security**: Automated security scanning
 - **Visual Reports**: Interactive pie charts with severity distribution
 - **Remediation**: Actionable fixes for each issue
+- **WCAG Grouping**: Categorized by WCAG guideline (1.1.1, 1.3.1, etc.)
 
 ## Usage
 ```bash
@@ -33,9 +34,6 @@ docker run -p 5000:5000 ai-accessibility-audit
 ```
 
 ## Report Output
-- **Console**: Detailed issue list with remediation
-- **HTML**: Interactive report with visual charts
-- **PDF**: Printable report with remediation instructions
-- **CSV**: Machine-readable format for data analysis
-- **Web**: Real-time audit with remediation guidance
-- **API**: JSON response for programmatic integration
+- **WCAG Groups**: Issues categorized by WCAG guideline (e.g., 1.1.1, 1.3.1)
+- **Visual Reports**: Interactive pie charts showing issue severity
+- **All Formats**: Console, HTML, PDF, CSV, and web interface with remediation guidance
