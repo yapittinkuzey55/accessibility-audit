@@ -1,14 +1,29 @@
 # Contributing to AI Accessibility Audit Tool
 
-Contributions are welcome! Please follow these steps:
+We welcome all contributions! Follow these steps to contribute:
 
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/your-feature`).
-3. Make your changes.
-4. Commit your changes (`git commit -m 'Add feature'`).
-5. Push to the branch (`git push origin feature/your-feature`).
-6. Open a pull request.
+## Reporting Issues
+1. Check if the issue already exists in [GitHub Issues](https://github.com/yapittinkuzey55/ai-accessibility-audit/issues)
+2. If not, create a new issue with:
+   - Clear title
+   - Detailed description
+   - Steps to reproduce
+
+## Submitting Pull Requests
+1. Fork the repository
+2. Create a new branch (`git checkout -b feature/your-feature`)
+3. Make changes with:
+   - PEP8-compliant code
+   - Tests for new functionality
+   - Updated documentation
+4. Commit with descriptive message
+5. Push to your fork
+6. Submit pull request with:
+   - Summary of changes
+   - Related issue number (if any)
 
 ## Code Style
-- Follow PEP8 guidelines.
-- Include tests for new features.
+- Follow PEP8 guidelines
+- Write clear docstrings
+- Keep functions under 20 lines
+- Use type hints where appropriate
