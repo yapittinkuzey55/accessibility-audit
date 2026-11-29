@@ -1,0 +1,14 @@
+.git
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+Dockerfile
+.dockerignore
+*.log
+*.tmp
+*.swp
+*.swo
+*.DS_Store
