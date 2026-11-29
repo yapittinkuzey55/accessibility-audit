@@ -14,5 +14,7 @@ jobs:
         python-version: '3.8'
     - name: Install dependencies
       run: pip install -r requirements.txt
+    - name: Security scan
+      run: pip install safety && safety check
     - name: Run tests
       run: python test_main.py

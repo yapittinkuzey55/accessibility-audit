@@ -11,7 +11,10 @@ def index():
 def audit():
     url = request.form['url']
     result = analyze_accessibility(url)
-    return render_template('report.html', url=url, issues=result['issues'])
+    # Count severity levels
+    high_count = sum(1 for issue in result['issues'] if issue['severity'] == 'high')
+    medium_count = sum(1 for issue in result['issues'] if issue['severity'] == 'medium')
+    return render_template('report.html', url=url, issues=result['issues'], high_count=high_count, medium_count=medium_count)
 
 if __name__ == '__main__':
     app.run(debug=True)

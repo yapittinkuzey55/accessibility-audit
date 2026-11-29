@@ -2,6 +2,7 @@
 <html>
 <head>
     <title>Accessibility Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
     <h1>Accessibility Report for {{ url }}</h1>
@@ -11,5 +12,21 @@
             <li>{{ issue.issue }} ({{ issue.severity }})</li>
         {% endfor %}
     </ul>
+    <h2>Issue Severity Distribution</h2>
+    <canvas id="issueChart" width="400" height="200"></canvas>
+    <script>
+        const ctx = document.getElementById('issueChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'pie',
+            data: {
+                labels: ['High', 'Medium'],
+                datasets: [{
+                    label: 'Issue Severity',
+                    data: [{{ high_count }}, {{ medium_count }}],
+                    backgroundColor: ['#FF6384', '#36A2EB']
+                }]
+            }
+        });
+    </script>
 </body>
 </html>

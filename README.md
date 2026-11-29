@@ -8,6 +8,8 @@ An AI-powered tool for auditing web accessibility compliance, generating actiona
 - **Mock AI**: Simulates WCAG 2.1 checks with issue classification
 - **Comprehensive**: 4+ report formats (console, HTML, PDF, web)
 - **Docker**: Containerized deployment for easy scaling
+- **Security**: Automated security scanning (safety)
+- **Visual Reports**: Interactive pie charts showing issue severity
 
 ## Installation
 ```bash
@@ -32,6 +34,6 @@ docker run -p 5000:5000 ai-accessibility-audit
 
 ## Report Output
 - Console: Detailed issue list
-- File: `accessibility_report.html` (HTML)
+- File: `accessibility_report.html` (HTML with visual chart)
 - File: `accessibility_report.pdf` (PDF)
-- Web: Interactive report at `http://localhost:5000`
+- Web: Interactive report with severity visualization
